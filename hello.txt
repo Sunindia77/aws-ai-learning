@@ -1,0 +1,9 @@
+Hello AWS!
+
+This is my first Python + AWS POC.
+
+I am learning:
+- Python
+- boto3
+- Amazon S3
+- AWS IAM
